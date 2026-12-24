@@ -12,6 +12,8 @@
 
 
 ## SIMULATION OUTPUT:
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 1 51 36 PM" src="https://github.com/user-attachments/assets/0764f761-4625-46f1-b25b-fd14331be8d1" />
+
 
 
 ## PROCEDURE:
@@ -37,3 +39,4 @@
 
 RESULT:
 Thus the LT-SPICE Tool has been studied and Digital to Analog circuit is simulated.
+
